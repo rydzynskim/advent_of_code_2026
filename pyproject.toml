@@ -1,0 +1,9 @@
+[project]
+name = "advent-of-code-2026"
+version = "0.1.0"
+readme = "README.md"
+authors = [
+    { name = "Mitch Rydzynski", email = "mitch.rydzynski@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
